@@ -1,15 +1,15 @@
 {
   "status": "degraded",
-  "source": "previous-fallback-filtered",
+  "source": "fixed-fallback",
   "intervalMinutes": 30,
-  "startedAt": "2026-12-14T13:35:53.137Z",
-  "completedAt": "2026-12-14T13:35:53.472Z",
-  "nextUpdateAt": "2026-12-14T14:05:53.472Z",
-  "productsCount": 0,
-  "runCount": 1124,
+  "startedAt": "2026-12-16T15:53:19.073Z",
+  "completedAt": "2026-12-16T15:53:19.525Z",
+  "nextUpdateAt": "2026-12-16T16:23:19.525Z",
+  "productsCount": 19,
+  "runCount": 1125,
   "diagnostics": {
     "apiOk": false,
-    "runCount": 1124,
+    "runCount": 1125,
     "keywordCounts": {},
     "topPerformingCount": 0,
     "candidatesRaw": 0,
@@ -24,7 +24,10 @@
     "errors": [
       "checagem inicial: [10000] Erro interno da Shopee. Costuma se resolver sozinho na próxima execução."
     ],
+    "duplicatesDroppedExact": 0,
+    "duplicatesComparedAcrossStores": 0,
+    "uniqueCandidatesAfterDedupe": 19,
     "dynamicPublished": 0,
-    "historyEntries": 2881
+    "historyEntries": 2358
   }
 }
